@@ -1,0 +1,75 @@
+name: CI
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.12"]
+    env:
+      UV_PYTHON: ${{ matrix.python }}
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v6
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+      - run: uv sync --locked --extra train
+      - run: uv run --no-sync ruff check .
+      - run: uv run --no-sync ruff format --check .
+      - run: uv run --no-sync pytest -q
+      - name: Verify installed wheel
+        run: |
+          uv build --wheel
+          uv pip install --reinstall --no-deps dist/*.whl
+          .venv/bin/tinyner infer releases/base "Rizky Pratama bekerja di Bandung."
+      - name: Train and export a small CPU fixture
+        run: |
+          .venv/bin/tinyner prepare --synthetic 100
+          .venv/bin/tinyner train nano --epochs 1 --device cpu
+          .venv/bin/tinyner export runs/nano/best.ckpt --output models/nano
+
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: astral-sh/setup-uv@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: |
+          uv sync --locked --extra edge
+          echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+      - working-directory: site
+        env:
+          VITE_REPO: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          npm ci
+          npm run build
+          npx playwright install --with-deps chromium
+          npm test
+      - uses: actions/upload-pages-artifact@v4
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: site/dist
+
+  deploy:
+    needs: [python, site]
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency: pages
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

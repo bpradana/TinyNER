@@ -1,0 +1,19 @@
+{
+  "name": "tinyner-playground",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python3 prepare.py && tsc --noEmit && vite build",
+    "dev": "python3 prepare.py && vite",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.60.0",
+    "onnxruntime-web": "^1.22.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

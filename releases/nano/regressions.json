@@ -1,0 +1,184 @@
+{
+  "negative_documents": {
+    "total": 0,
+    "with_false_positive": 0,
+    "entity_false_positives": 0,
+    "false_positive_rate": 0.0
+  },
+  "examples": [
+    {
+      "input": "On Monday, Sarah Mitchell joined Horizon Analytics in Singapore to lead the launch of Project Atlas.",
+      "gold": [],
+      "predictions": [
+        {
+          "type": "PERSON",
+          "text": "Monday",
+          "start": 3,
+          "end": 9
+        },
+        {
+          "type": "PERSON",
+          "text": "Sarah Mitchell",
+          "start": 11,
+          "end": 25
+        },
+        {
+          "type": "PERSON",
+          "text": "Horizon Analytics",
+          "start": 33,
+          "end": 50
+        },
+        {
+          "type": "LOCATION",
+          "text": "Singapore",
+          "start": 54,
+          "end": 63
+        },
+        {
+          "type": "LOCATION",
+          "text": "Project",
+          "start": 86,
+          "end": 93
+        }
+      ]
+    },
+    {
+      "input": "Rizky Pratama bekerja di PT Nusantara Digital dan akan menghadiri konferensi teknologi di Bandung pada 12 Januari 2027.",
+      "gold": [],
+      "predictions": [
+        {
+          "type": "PERSON",
+          "text": "Rizky Pratama",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "type": "ORGANIZATION",
+          "text": "PT Nusantara Digital",
+          "start": 25,
+          "end": 45
+        },
+        {
+          "type": "LOCATION",
+          "text": "Bandung",
+          "start": 90,
+          "end": 97
+        },
+        {
+          "type": "DATE",
+          "text": "12 Januari 2027",
+          "start": 103,
+          "end": 118
+        }
+      ]
+    },
+    {
+      "input": "Please contact Emma Wilson at emma.wilson@example.org or +1 202-555-0147. Send the package to 123 Example Street, Springfield.",
+      "gold": [],
+      "predictions": [
+        {
+          "type": "PERSON",
+          "text": "Emma Wilson",
+          "start": 15,
+          "end": 26
+        },
+        {
+          "type": "EMAIL",
+          "text": "emma.wilson@example.org",
+          "start": 30,
+          "end": 53
+        },
+        {
+          "type": "PHONE",
+          "text": "+1 202-555-0147",
+          "start": 57,
+          "end": 72
+        },
+        {
+          "type": "ADDRESS",
+          "text": "123 Example Street, Springfield",
+          "start": 94,
+          "end": 125
+        }
+      ]
+    },
+    {
+      "input": "Nama: Dewi Lestari; NIK: 0000004501900001; tanggal lahir: 05-01-1990; NPWP: 00.000.000.0-000.000; rekening: 000123456789.",
+      "gold": [],
+      "predictions": [
+        {
+          "type": "PERSON",
+          "text": "Dewi Lestari",
+          "start": 6,
+          "end": 18
+        },
+        {
+          "type": "NIK",
+          "text": "0000004501900001",
+          "start": 25,
+          "end": 41
+        },
+        {
+          "type": "DATE_OF_BIRTH",
+          "text": "05-01-1990",
+          "start": 58,
+          "end": 68
+        },
+        {
+          "type": "NPWP",
+          "text": "00.000.000.0-000.000",
+          "start": 76,
+          "end": 96
+        },
+        {
+          "type": "BANK_ACCOUNT",
+          "text": "000123456789",
+          "start": 108,
+          "end": 120
+        }
+      ]
+    },
+    {
+      "input": "Invoice INV-2026-104 was issued by PT Merah Putih to Daniel Lee for Rp 2.500.000, with a 10% discount. Payment is due on 31 December 2026. Server IP: 192.0.2.42.",
+      "gold": [],
+      "predictions": [
+        {
+          "type": "ORGANIZATION",
+          "text": "PT Merah Putih",
+          "start": 35,
+          "end": 49
+        },
+        {
+          "type": "PERSON",
+          "text": "Daniel Lee",
+          "start": 53,
+          "end": 63
+        },
+        {
+          "type": "MONEY",
+          "text": "Rp 2.500.000",
+          "start": 68,
+          "end": 80
+        },
+        {
+          "type": "PERCENT",
+          "text": "10%",
+          "start": 89,
+          "end": 92
+        },
+        {
+          "type": "DATE",
+          "text": "31 December 2026",
+          "start": 121,
+          "end": 137
+        },
+        {
+          "type": "IP_ADDRESS",
+          "text": "192.0.2.42",
+          "start": 150,
+          "end": 160
+        }
+      ]
+    }
+  ]
+}

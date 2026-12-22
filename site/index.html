@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TinyNER · Named entity playground</title>
+    <meta
+      name="description"
+      content="Find names, places and personal information in English and Indonesian text in your browser."
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <strong><i aria-hidden="true">[t]</i> TinyNER</strong
+      ><a id="repo" hidden>GitHub ↗</a>
+    </header>
+    <main>
+      <h1>Find the <em>entities.</em></h1>
+      <p>
+        Recognize 24 types of names, places and personal data in English and
+        Indonesian.
+      </p>
+      <section aria-label="Model and examples">
+        <div id="samples"><span>Try</span></div>
+        <div id="models" role="group" aria-label="Model size">
+          <button>Nano</button><button>Small</button
+          ><button aria-pressed="true">Base</button>
+        </div>
+      </section>
+      <div class="panes">
+        <article>
+          <div class="bar">
+            <label for="input">Your text</label
+            ><button id="clear">Clear</button>
+          </div>
+          <textarea
+            id="input"
+            placeholder="Type or paste an example…"
+            maxlength="10000"
+            spellcheck="false"
+            autocomplete="off"
+          ></textarea>
+          <div class="bar">
+            <small id="size"></small><button id="run">Analyze &nbsp; →</button>
+          </div>
+        </article>
+        <article>
+          <div class="bar">
+            Detected entities <small id="status" role="status"></small>
+          </div>
+          <div id="result" aria-live="polite"></div>
+          <div id="legend"></div>
+        </article>
+      </div>
+      <aside>
+        <svg
+          aria-hidden="true"
+          width="16"
+          height="16"
+          viewBox="0 0 20 20"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+        >
+          <rect x="4" y="8" width="12" height="10" rx="2" />
+          <path d="M6 8V6a4 4 0 1 1 8 0v2" />
+        </svg>
+        Text stays in your browser. Use fictional data. Predictions can miss
+        sensitive details.
+      </aside>
+    </main>
+    <footer>
+      <span>TinyNER · ONNX Runtime Web</span><a href="./NOTICES.md">Credits</a
+      ><a href="./LICENSE">MIT License</a>
+    </footer>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

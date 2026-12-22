@@ -1,0 +1,938 @@
+{
+  "all": {
+    "all": {
+      "precision": 0.6304347826086957,
+      "recall": 0.6904761904761905,
+      "f1": 0.6590909090909092,
+      "tp": 29,
+      "fp": 17,
+      "fn": 13,
+      "support": 42
+    }
+  },
+  "entity": {
+    "ADDRESS": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 2,
+      "fn": 2,
+      "support": 2
+    },
+    "BANK_ACCOUNT": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "fn": 1,
+      "support": 1
+    },
+    "CREDIT_CARD": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "support": 0
+    },
+    "DATE": {
+      "precision": 0.7,
+      "recall": 1.0,
+      "f1": 0.8235294117647058,
+      "tp": 7,
+      "fp": 3,
+      "fn": 0,
+      "support": 7
+    },
+    "DATE_OF_BIRTH": {
+      "precision": 1.0,
+      "recall": 0.4,
+      "f1": 0.5714285714285715,
+      "tp": 2,
+      "fp": 0,
+      "fn": 3,
+      "support": 5
+    },
+    "DRIVER_LICENSE": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "support": 0
+    },
+    "DURATION": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0
+    },
+    "EMAIL": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1": 0.6666666666666666,
+      "tp": 2,
+      "fp": 1,
+      "fn": 1,
+      "support": 3
+    },
+    "EVENT": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0
+    },
+    "IP_ADDRESS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "support": 2
+    },
+    "LANGUAGE": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0
+    },
+    "LOCATION": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "support": 2
+    },
+    "MONEY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "support": 2
+    },
+    "NIK": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "support": 1
+    },
+    "NPWP": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "support": 1
+    },
+    "ORGANIZATION": {
+      "precision": 0.2857142857142857,
+      "recall": 0.5,
+      "f1": 0.36363636363636365,
+      "tp": 2,
+      "fp": 5,
+      "fn": 2,
+      "support": 4
+    },
+    "PASSPORT": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0
+    },
+    "PERCENT": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "support": 2
+    },
+    "PERSON": {
+      "precision": 0.8333333333333334,
+      "recall": 0.5555555555555556,
+      "f1": 0.6666666666666667,
+      "tp": 5,
+      "fp": 1,
+      "fn": 4,
+      "support": 9
+    },
+    "PHONE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "support": 1
+    },
+    "PRODUCT": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0
+    },
+    "QUANTITY": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0
+    },
+    "TIME": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0
+    },
+    "USERNAME": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0
+    }
+  },
+  "language": {
+    "en": {
+      "precision": 0.5833333333333334,
+      "recall": 0.6666666666666666,
+      "f1": 0.6222222222222222,
+      "tp": 14,
+      "fp": 10,
+      "fn": 7,
+      "support": 21
+    },
+    "id": {
+      "precision": 0.6818181818181818,
+      "recall": 0.7142857142857143,
+      "f1": 0.6976744186046512,
+      "tp": 15,
+      "fp": 7,
+      "fn": 6,
+      "support": 21
+    }
+  },
+  "source": {
+    "manual": {
+      "precision": 0.6304347826086957,
+      "recall": 0.6904761904761905,
+      "f1": 0.6590909090909092,
+      "tp": 29,
+      "fp": 17,
+      "fn": 13,
+      "support": 42
+    }
+  },
+  "source_language": {
+    "manual/en": {
+      "precision": 0.5833333333333334,
+      "recall": 0.6666666666666666,
+      "f1": 0.6222222222222222,
+      "tp": 14,
+      "fp": 10,
+      "fn": 7,
+      "support": 21
+    },
+    "manual/id": {
+      "precision": 0.6818181818181818,
+      "recall": 0.7142857142857143,
+      "f1": 0.6976744186046512,
+      "tp": 15,
+      "fp": 7,
+      "fn": 6,
+      "support": 21
+    }
+  },
+  "negative_documents": {
+    "total": 0,
+    "with_false_positive": 0,
+    "entity_false_positives": 0,
+    "false_positive_rate": 0.0
+  },
+  "examples": [
+    {
+      "input": "Receipt INV-2027-901 and correlation ID 0000001234567890 have been archived.",
+      "gold": [],
+      "predictions": []
+    },
+    {
+      "input": "Tiket TRX-9831 belum ditutup. Versi aplikasi 12.4.8 dan nomor berkas 0000001234567890 sudah dicatat.",
+      "gold": [],
+      "predictions": []
+    },
+    {
+      "input": "Miriam Keith is due to arrive on 8 March 2027; her date of birth is 8 March 1995.",
+      "gold": [
+        {
+          "start": 0,
+          "end": 12,
+          "type": "PERSON"
+        },
+        {
+          "start": 33,
+          "end": 45,
+          "type": "DATE"
+        },
+        {
+          "start": 68,
+          "end": 80,
+          "type": "DATE_OF_BIRTH"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "PERSON",
+          "text": "Miriam Keith",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "type": "DATE",
+          "text": "8 March 2027",
+          "start": 33,
+          "end": 45
+        },
+        {
+          "type": "DATE_OF_BIRTH",
+          "text": "8 March 1995",
+          "start": 68,
+          "end": 80
+        }
+      ]
+    },
+    {
+      "input": "Tanggal lahir Farah Nirmala adalah 22 Mei 1998, sedangkan masa berlaku berakhir 22 Mei 2027.",
+      "gold": [
+        {
+          "start": 14,
+          "end": 27,
+          "type": "PERSON"
+        },
+        {
+          "start": 35,
+          "end": 46,
+          "type": "DATE_OF_BIRTH"
+        },
+        {
+          "start": 80,
+          "end": 91,
+          "type": "DATE"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "PERSON",
+          "text": "Farah Nirmala",
+          "start": 14,
+          "end": 27
+        },
+        {
+          "type": "DATE",
+          "text": "22 Mei 1998",
+          "start": 35,
+          "end": 46
+        },
+        {
+          "type": "DATE",
+          "text": "22 Mei 2027",
+          "start": 80,
+          "end": 91
+        }
+      ]
+    },
+    {
+      "input": "The birth certificate lists 2001-04-03, but the form was submitted on 2001-04-03.",
+      "gold": [
+        {
+          "start": 28,
+          "end": 38,
+          "type": "DATE_OF_BIRTH"
+        },
+        {
+          "start": 70,
+          "end": 80,
+          "type": "DATE"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "DATE",
+          "text": "2001-04-03",
+          "start": 28,
+          "end": 38
+        },
+        {
+          "type": "DATE",
+          "text": "2001-04-03",
+          "start": 70,
+          "end": 80
+        }
+      ]
+    },
+    {
+      "input": "Pada 12-08-2026, data kelahiran Dian Laksana diperbaiki menjadi 12-08-1998.",
+      "gold": [
+        {
+          "start": 5,
+          "end": 15,
+          "type": "DATE"
+        },
+        {
+          "start": 32,
+          "end": 44,
+          "type": "PERSON"
+        },
+        {
+          "start": 64,
+          "end": 74,
+          "type": "DATE_OF_BIRTH"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "DATE",
+          "text": "12-08-2026",
+          "start": 5,
+          "end": 15
+        },
+        {
+          "type": "ORGANIZATION",
+          "text": "Dian Laksana",
+          "start": 32,
+          "end": 44
+        },
+        {
+          "type": "DATE_OF_BIRTH",
+          "text": "12-08-1998",
+          "start": 64,
+          "end": 74
+        }
+      ]
+    },
+    {
+      "input": "The package belongs to Peter Langford. Write to peter.langford+support@example.org; don't include reference X-2027-55.",
+      "gold": [
+        {
+          "start": 23,
+          "end": 37,
+          "type": "PERSON"
+        },
+        {
+          "start": 48,
+          "end": 82,
+          "type": "EMAIL"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "PERSON",
+          "text": "Peter Langford",
+          "start": 23,
+          "end": 37
+        },
+        {
+          "type": "EMAIL",
+          "text": "langford+support@example.org",
+          "start": 54,
+          "end": 82
+        }
+      ]
+    },
+    {
+      "input": "Untuk pengaduan lanjutkan ke bunga_sari@example.net, jangan sertakan kode DOC-7123.",
+      "gold": [
+        {
+          "start": 29,
+          "end": 51,
+          "type": "EMAIL"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "EMAIL",
+          "text": "bunga_sari@example.net",
+          "start": 29,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "input": "Ship to 48 Fiction Road, Unit 3, Cambridge and call +1 415-555-0118 upon arrival.",
+      "gold": [
+        {
+          "start": 8,
+          "end": 42,
+          "type": "ADDRESS"
+        },
+        {
+          "start": 52,
+          "end": 67,
+          "type": "PHONE"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "ADDRESS",
+          "text": "48 Fiction Road",
+          "start": 8,
+          "end": 23
+        },
+        {
+          "type": "ORGANIZATION",
+          "text": "Unit 3",
+          "start": 25,
+          "end": 31
+        },
+        {
+          "type": "PHONE",
+          "text": "+1 415-555-0118",
+          "start": 52,
+          "end": 67
+        }
+      ]
+    },
+    {
+      "input": "Paket milik Fani Darma ditujukan ke Jalan Fiktif No. 27, Blok G, Padang.",
+      "gold": [
+        {
+          "start": 12,
+          "end": 22,
+          "type": "PERSON"
+        },
+        {
+          "start": 36,
+          "end": 71,
+          "type": "ADDRESS"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "ORGANIZATION",
+          "text": "Fani Darma",
+          "start": 12,
+          "end": 22
+        },
+        {
+          "type": "ADDRESS",
+          "text": "Jalan Fiktif No. 27, Blok G",
+          "start": 36,
+          "end": 63
+        }
+      ]
+    },
+    {
+      "input": "Malcolm Ford left Ironbridge Ventures in Bristol.",
+      "gold": [
+        {
+          "start": 0,
+          "end": 12,
+          "type": "PERSON"
+        },
+        {
+          "start": 18,
+          "end": 37,
+          "type": "ORGANIZATION"
+        },
+        {
+          "start": 41,
+          "end": 48,
+          "type": "LOCATION"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "ORGANIZATION",
+          "text": "Malcolm Ford left Ironbridge Ventures",
+          "start": 0,
+          "end": 37
+        },
+        {
+          "type": "LOCATION",
+          "text": "Bristol",
+          "start": 41,
+          "end": 48
+        }
+      ]
+    },
+    {
+      "input": "PT Karya Harmoni mengundang Reza Wisesa ke Makassar.",
+      "gold": [
+        {
+          "start": 0,
+          "end": 16,
+          "type": "ORGANIZATION"
+        },
+        {
+          "start": 28,
+          "end": 39,
+          "type": "PERSON"
+        },
+        {
+          "start": 43,
+          "end": 51,
+          "type": "LOCATION"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "ORGANIZATION",
+          "text": "PT Karya Harmoni",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "type": "ORGANIZATION",
+          "text": "Reza Wisesa",
+          "start": 28,
+          "end": 39
+        },
+        {
+          "type": "LOCATION",
+          "text": "Makassar",
+          "start": 43,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "input": "The contract with Frontier Capital was approved by Joyce Adams.",
+      "gold": [
+        {
+          "start": 18,
+          "end": 34,
+          "type": "ORGANIZATION"
+        },
+        {
+          "start": 51,
+          "end": 62,
+          "type": "PERSON"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "PERSON",
+          "text": "Frontier Capital",
+          "start": 18,
+          "end": 34
+        },
+        {
+          "type": "PERSON",
+          "text": "Joyce Adams",
+          "start": 51,
+          "end": 62
+        }
+      ]
+    },
+    {
+      "input": "Nisa Halimah mengundurkan diri dari Yayasan Cipta Mulia.",
+      "gold": [
+        {
+          "start": 0,
+          "end": 12,
+          "type": "PERSON"
+        },
+        {
+          "start": 36,
+          "end": 55,
+          "type": "ORGANIZATION"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "PERSON",
+          "text": "Nisa Halimah",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "type": "ORGANIZATION",
+          "text": "Yayasan Cipta Mulia",
+          "start": 36,
+          "end": 55
+        }
+      ]
+    },
+    {
+      "input": "Reference number 0000001122334455 differs from the applicant's national identity number (NIK) 0000009988776655.",
+      "gold": [
+        {
+          "start": 94,
+          "end": 110,
+          "type": "NIK"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "NIK",
+          "text": "0000001122334455",
+          "start": 17,
+          "end": 33
+        },
+        {
+          "type": "NIK",
+          "text": "0000009988776655",
+          "start": 94,
+          "end": 110
+        }
+      ]
+    },
+    {
+      "input": "Nomor referensi 000123456789 berbeda dengan nomor rekening 000987654321. NPWP: 00.111.222.0-000.000.",
+      "gold": [
+        {
+          "start": 59,
+          "end": 71,
+          "type": "BANK_ACCOUNT"
+        },
+        {
+          "start": 79,
+          "end": 99,
+          "type": "NPWP"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "NPWP",
+          "text": "00.111.222.0-000.000",
+          "start": 79,
+          "end": 99
+        }
+      ]
+    },
+    {
+      "input": "Invoice F-2027-200: USD 540.20 due 25 May 2027 after a 15% discount.",
+      "gold": [
+        {
+          "start": 20,
+          "end": 30,
+          "type": "MONEY"
+        },
+        {
+          "start": 35,
+          "end": 46,
+          "type": "DATE"
+        },
+        {
+          "start": 55,
+          "end": 58,
+          "type": "PERCENT"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "MONEY",
+          "text": "USD 540.20",
+          "start": 20,
+          "end": 30
+        },
+        {
+          "type": "DATE",
+          "text": "25 May 2027",
+          "start": 35,
+          "end": 46
+        },
+        {
+          "type": "PERCENT",
+          "text": "15%",
+          "start": 55,
+          "end": 58
+        }
+      ]
+    },
+    {
+      "input": "Bayar Rp 350.000 sebelum 14 Februari 2027, setelah potongan 5%. Nomor invoice INV-2027-904.",
+      "gold": [
+        {
+          "start": 6,
+          "end": 16,
+          "type": "MONEY"
+        },
+        {
+          "start": 25,
+          "end": 41,
+          "type": "DATE"
+        },
+        {
+          "start": 60,
+          "end": 62,
+          "type": "PERCENT"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "MONEY",
+          "text": "Rp 350.000",
+          "start": 6,
+          "end": 16
+        },
+        {
+          "type": "DATE",
+          "text": "14 Februari 2027",
+          "start": 25,
+          "end": 41
+        },
+        {
+          "type": "PERCENT",
+          "text": "5%",
+          "start": 60,
+          "end": 62
+        }
+      ]
+    },
+    {
+      "input": "The source address was 203.0.113.91. Release 3.12.8 succeeded; job JOB-2026-88 is complete.",
+      "gold": [
+        {
+          "start": 23,
+          "end": 35,
+          "type": "IP_ADDRESS"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "IP_ADDRESS",
+          "text": "203.0.113.91",
+          "start": 23,
+          "end": 35
+        },
+        {
+          "type": "DRIVER_LICENSE",
+          "text": "JOB",
+          "start": 67,
+          "end": 70
+        }
+      ]
+    },
+    {
+      "input": "Alamat IP 198.51.100.19 terdeteksi. Nomor tiket T-4211 dan build 5.6.12 hanya referensi.",
+      "gold": [
+        {
+          "start": 10,
+          "end": 23,
+          "type": "IP_ADDRESS"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "IP_ADDRESS",
+          "text": "198.51.100.19",
+          "start": 10,
+          "end": 23
+        }
+      ]
+    },
+    {
+      "input": "The email field was left empty. The random identifier account-0001 is a test fixture.",
+      "gold": [],
+      "predictions": [
+        {
+          "type": "NPWP",
+          "text": "0001",
+          "start": 62,
+          "end": 66
+        }
+      ]
+    },
+    {
+      "input": "Kolom telepon dan nomor identitas belum diisi. Nomor antrian 0012987 bukan data pribadi.",
+      "gold": [],
+      "predictions": [
+        {
+          "type": "CREDIT_CARD",
+          "text": "0012987",
+          "start": 61,
+          "end": 68
+        }
+      ]
+    },
+    {
+      "input": "We received the application on June 7, 2025. In the birth-date field, enter June 7, 1999.",
+      "gold": [
+        {
+          "start": 31,
+          "end": 43,
+          "type": "DATE"
+        },
+        {
+          "start": 76,
+          "end": 88,
+          "type": "DATE_OF_BIRTH"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "DATE",
+          "text": "June 7, 2025",
+          "start": 31,
+          "end": 43
+        },
+        {
+          "type": "DATE",
+          "text": "June 7, 1999",
+          "start": 76,
+          "end": 88
+        }
+      ]
+    },
+    {
+      "input": "Jangan salah mengirimkan surel ke helpdesk@example.com; nomor dokumen 0000001111111111 bukan NIK.",
+      "gold": [
+        {
+          "start": 34,
+          "end": 54,
+          "type": "EMAIL"
+        }
+      ],
+      "predictions": [
+        {
+          "type": "EMAIL",
+          "text": "helpdesk@example.com",
+          "start": 34,
+          "end": 54
+        },
+        {
+          "type": "BANK_ACCOUNT",
+          "text": "0000001111111111",
+          "start": 70,
+          "end": 86
+        }
+      ]
+    }
+  ]
+}

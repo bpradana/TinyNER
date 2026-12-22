@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+runs/
+models/
+*.ckpt
+.DS_Store
+dist/
+node_modules/
+site/public/
+site/test-results/
+site/playwright-report/
+*.log
