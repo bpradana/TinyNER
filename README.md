@@ -5,21 +5,27 @@
 
 TinyNER finds **24 types of entities in English and Indonesian**. It returns the original text, type and character offsets for each match. Run it on a CPU with Python or try the [browser playground](#browser-playground). All three trained models are included.
 
-```text
-Rizky Pratama bekerja di PT Nusantara Digital dan akan menghadiri konferensi teknologi di Bandung pada 12 Januari 2027.
-└─ PERSON                └─ ORGANIZATION                                                 └─ LOCATION  └─ DATE
-```
-
 **Use fictional data when experimenting.** TinyNER can miss sensitive details and misclassify ordinary text. Review its output and measure recall on representative documents before using it in a redaction workflow.
 
 ## Quick start
 
-From the repository root, install [uv](https://docs.astral.sh/uv/) and run the following commands. Inference needs only NumPy, ONNX Runtime and a local model bundle. After setup it works offline.
+Install [uv](https://docs.astral.sh/uv/) and run the following commands. Inference needs only NumPy, ONNX Runtime and a local model bundle. After setup it works offline.
 
 ```bash
+git clone https://github.com/bpradana/TinyNER.git
+cd TinyNER
 uv sync --locked --extra edge
 uv run --no-sync tinyner infer releases/base "Rizky Pratama bekerja di PT Nusantara Digital dan akan menghadiri konferensi teknologi di Bandung pada 12 Januari 2027."
 ```
+
+Base finds four entities in the Indonesian example.
+
+| Entity | Type | Start | End |
+| --- | --- | ---: | ---: |
+| Rizky Pratama | PERSON | 0 | 13 |
+| PT Nusantara Digital | ORGANIZATION | 25 | 45 |
+| Bandung | LOCATION | 90 | 97 |
+| 12 Januari 2027 | DATE | 103 | 118 |
 
 The CLI prints a JSON array. Omit the text argument to read standard input. Add `--precision fp32` to use the full-precision encoder.
 
@@ -42,13 +48,7 @@ for entity in ner.extract(text):
 print(ner.redact(text, types={"EMAIL", "PHONE"}))
 ```
 
-```text
-PERSON 15 26 Emma Wilson
-EMAIL 30 53 emma.wilson@example.org
-PHONE 57 72 +1 202-555-0147
-ADDRESS 94 125 123 Example Street, Springfield
-Please contact Emma Wilson at [REDACTED] or [REDACTED]. Send the package to 123 Example Street, Springfield.
-```
+Base detects Emma Wilson, her email address, phone number and delivery address. The call to `redact` replaces only the email and phone number with `[REDACTED]`.
 
 Offsets count Unicode code points, start inclusive and end exclusive. Spans are flat and non-overlapping. Omit `types` to replace all detected entities, or pass `replacement` to customize the marker.
 
