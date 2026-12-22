@@ -34,7 +34,8 @@ jobs:
           .venv/bin/tinyner export runs/nano/best.ckpt --output models/nano
 
   site:
-    runs-on: ubuntu-latest
+    # The locked Playwright release has no Chromium build for Ubuntu 26.04.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v6
       - uses: astral-sh/setup-uv@v7
@@ -46,14 +47,16 @@ jobs:
       - run: |
           uv sync --locked --extra edge
           echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
-      - working-directory: site
+      - run: npm ci
+        working-directory: site
+      - run: npm run build
+        working-directory: site
         env:
           VITE_REPO: ${{ github.server_url }}/${{ github.repository }}
-        run: |
-          npm ci
-          npm run build
-          npx playwright install --with-deps chromium
-          npm test
+      - run: npx playwright install --with-deps chromium
+        working-directory: site
+      - run: npm test
+        working-directory: site
       - uses: actions/upload-pages-artifact@v4
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
